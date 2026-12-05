@@ -9,6 +9,7 @@ const priceFormatter = new Intl.NumberFormat('sv-SE', {
  * Unit price incl. VAT per article id. A missing id means the price is still
  * being calculated; null means the calculation failed.
  */
+
 export type PricesInclVat = Record<string, number | null>
 
 interface ArticleListProps {
